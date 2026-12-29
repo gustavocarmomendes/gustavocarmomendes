@@ -1,100 +1,58 @@
-# Gustavo Mendes
+[![Gustavo Mendes, desenvolvedor back-end. Abrir portfólio interativo](./capa.png)](https://gustavocarmomendes.github.io/portfolio/)
 
-## Desenvolvedor de Software | Back-end | .NET
-
-Sou **Desenvolvedor Júnior**, formado, com foco em **back-end e sistemas orientados a processos de negócio**. Atuo principalmente com **C# e .NET**, trabalhando com regras de negócio, bancos de dados relacionais, integrações e automações. Tenho perfil analítico, valorizo código previsível e decisões técnicas bem justificadas.
-
-Meu foco não é quantidade de commits ou métricas superficiais, mas **clareza lógica, consistência e entendimento do domínio**.
-
----
-
-## Contato
-
-🔗 **LinkedIn**: [https://www.linkedin.com/in/gustavo-mendes-ads/](https://www.linkedin.com/in/gustavo-mendes-ads/)
-
-📧 **E-mail**: gustavosmensey@gmail.com
-
-📸 **Instagram**: [https://www.instagram.com/gustagkn](https://www.instagram.com/gustagkn)
-
----
-
-## Stack Técnica
-
-### Linguagens
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,java,ts,js,python" />
+<p align="center">
+  <a href="https://gustavocarmomendes.github.io/portfolio/"><strong>Portfólio&nbsp;3D</strong></a> &ensp;
+  <a href="https://www.linkedin.com/in/gustavo-mendes-ads/">LinkedIn</a> &ensp;
+  <a href="mailto:gustavosmensey@gmail.com">E-mail</a> &ensp;
+  <a href="https://gustavocarmomendes.github.io/portfolio/curriculo-gustavo-mendes.pdf">Currículo&nbsp;(PT)</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://gustavocarmomendes.github.io/portfolio/resume-gustavo-mendes.pdf" lang="en">CV&nbsp;(EN)</a>
 </p>
 
-* **C# / .NET** (principal)
-* Java
-* TypeScript / JavaScript
-* Python
+Sou **Gustavo do Carmo Mendes**, desenvolvedor back-end júnior na **Multiloja**, em Curitiba (PR). Crio APIs, serviços e automações com **C#, .NET e Python**.
 
----
+Na infância, eu criava artes no Photoshop, editava vídeos e explorava o 3D no Cinema 4D. Essa experiência com design influencia até minhas APIs. Quando uma validação falha, penso em como a resposta pode indicar qual campo corrigir e por quê.
 
-### Back-end & Arquitetura
+## Meu trabalho na Multiloja
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=dotnet" />
-</p>
+Entrei na equipe em agosto de 2024. No fim de novembro, fui o primeiro estagiário da empresa a ser efetivado em **menos de quatro meses**.
 
-* APIs REST
-* Separação de camadas (Controller / Service / Repository)
-* Regras de negócio e validações
-* Integração entre sistemas
-* Código orientado à manutenção e leitura
+Em janeiro de 2025, comecei como desenvolvedor júnior. Hoje ajudo a definir requisitos, organizo as entregas dos projetos e oriento estagiários.
 
----
+- Implementei o cadastro de produtos e a montagem de kits, das telas às regras de aprovação.
+- Desenvolvo APIs REST para integrar aplicações internas ao ERP.
+- Crio automações em Python e serviços que processam dados em segundo plano.
+- Investigo falhas em produção e adiciono funcionalidades a sistemas legados.
 
-### Bancos de Dados
+<details>
+<summary><strong>Tecnologias que uso e estudo</strong></summary>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql" />
-</p>
+| Área | Tecnologias |
+| --- | --- |
+| Back-end | C#, .NET Framework, ASP.NET MVC, Python, FastAPI, Java |
+| Dados | SQL, PostgreSQL, MySQL, MongoDB |
+| Integrações e automação | APIs REST, RabbitMQ, serviços do Windows, Power Automate |
+| Interfaces | TypeScript, JavaScript, React, Next.js, Windows Forms, Java Swing |
+| Desenvolvimento e entrega | Git, GitHub, Azure DevOps, Azure |
 
-* PostgreSQL
-* MySQL
-* Modelagem relacional
-* SQL avançado (joins, agregações, análise de inconsistências)
+</details>
 
----
+## Projetos em destaque
 
-### Automação & Processos
+**[Portfólio 3D](https://github.com/gustavocarmomendes/portfolio)** · `TypeScript` `Next.js` `Three.js`
 
-![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white)
-![BPM](https://img.shields.io/badge/BPM-Process%20Automation-333333?style=for-the-badge)
+A rolagem guia a câmera por uma placa de circuito que conta minha história. No [laboratório interativo](https://gustavocarmomendes.github.io/portfolio/#laboratorio), envie a mesma nota de teste duas vezes para ver como a API simulada aceita o primeiro envio (`201 Created`) e bloqueia o segundo (`409 Conflict`).
 
+**[Controle de tempo](https://github.com/gustavocarmomendes/Time-Manager-Project)** · `Java` `JDBC` `MySQL`
 
+Criei um cronômetro que usa `LocalTime` e `Duration` para calcular o tempo de cada tarefa. O histórico de cada projeto fica salvo no MySQL.
 
-* Power Automate
-* BPM (modelagem e automação de processos)
-* Automação de fluxos operacionais
+**[Caixa de peixaria](https://github.com/gustavocarmomendes/Fish-sale-Project)** · `Java` `Swing` `JDBC`
 
----
+Em equipe, desenvolvi um sistema de caixa que calcula o valor de cada venda, atualiza o total do dia e permite consultar os lançamentos.
 
-### Ferramentas
+## Como cheguei até aqui
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github" />
-</p>
+Meu primo Bruno me apresentou à programação. Trabalhei como auxiliar de manutenção para pagar os estudos e aprendi **Java** construindo pequenos sistemas.
 
-* Git e GitHub
-* Versionamento e organização de branches
-* Consumo e teste de APIs
-* Ambiente Windows
+Em 2024, concluí **Análise e Desenvolvimento de Sistemas** no Senac Paraná. Atualmente, curso a pós-graduação em **Java Applied Engineering** na **UNIPDS**.
 
----
-
-## Direção Profissional
-
-Tenho interesse em atuar em ambientes que valorizem:
-
-* Back-end sólido e bem estruturado
-* Processos claros e automatizados
-* Decisões técnicas baseadas em lógica e impacto real
-* Evolução contínua, tanto técnica quanto conceitual
-
----
-
-📌 **Aberto a conexões, trocas técnicas e oportunidades que priorizem aprendizado, responsabilidade e crescimento consistente.**
+Nas horas livres, gosto de animes e jogos online. Depois de uma conversa com amigos, quis entender como ajustar a sensibilidade do mouse ao trocar de jogo. Foi assim que nasceu meu [protótipo de conversor em Java](https://github.com/gustavocarmomendes/Gaming-Sensitivity-Converter-Project).
