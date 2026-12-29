@@ -1,4 +1,4 @@
-[![Gustavo Mendes, desenvolvedor back-end. Abrir portfólio interativo](./capa.png)](https://gustavocarmomendes.github.io/portfolio/)
+[![Gustavo Mendes, desenvolvedor back-end. Abrir portfólio interativo](./capa.webp)](https://gustavocarmomendes.github.io/portfolio/)
 
 <p align="center">
   <a href="https://gustavocarmomendes.github.io/portfolio/"><strong>Portfólio&nbsp;3D</strong></a> &ensp;
